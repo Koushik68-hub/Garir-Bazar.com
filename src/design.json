@@ -1,0 +1,26 @@
+[
+    {
+        "image":"Sub.image.png",
+        "name": "4WD & SUVs"
+    },
+    {
+        "image":"Sedan.jpg",
+        "name": "Sedan"
+    },
+    {
+        "image":"Hatch.jpg",
+        "name": "Hatch"
+    },
+    {
+        "image":"station-wagons.jpg",
+        "name": "Station Wagons"
+    },
+    {
+        "image":"buses&vans.jpg",
+        "name": "Buses & Vans"
+    },
+    {
+        "image":"Truck.jpg",
+        "name": "Truck"
+    }
+]

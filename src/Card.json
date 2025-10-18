@@ -1,0 +1,98 @@
+[
+    {
+        "image": "Toyota.jpg",
+        "Title": "2022 AM GENERAL TOYOTA MODEL",
+        "Tag": "PRICE",
+        "Price":"BDT 11,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+      {
+        "image": "Suzuki.jpg",
+        "Title": "2003 SUJUKI LIANA",
+        "Tag": "PRICE",
+        "Price":"NEGOTIABLE",
+        "Location": "Shariatpur",
+        "Milage": "100,000 km"
+    },
+      {
+        "image": "Mitsubishi.jpg",
+        "Title": "2025 MITSUBISHI OUTLANDER",
+        "Tag": "PRICE",
+        "Price":"BDT 6,600,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+      {
+        "image": "Mazda.jpg",
+        "Title": "2018 MAZDA 6 MPS",
+        "Tag": "PRICE",
+        "Price":"BDT 15,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+      {
+        "image": "BMW.jpg",
+        "Title": "BMW M BOSS DRIVES THE NEW",
+        "Tag": "PRICE",
+        "Price":"BDT 11,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+      {
+        "image": "Mitsubishi.jpg",
+        "Title": "2025 MITSUBISHI OUTLANDER",
+        "Tag": "PRICE",
+        "Price":"BDT 11,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+      {
+        "image": "Toyota.jpg",
+        "Title": "2022 AM GENERAL TOYOTA MODEL",
+        "Tag": "PRICE",
+        "Price":"BDT 11,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+    {
+        "image": "range-rover.jpg",
+        "Title": "RANGE ROVER SPORT RECALLED DUE TO FIRE RISK",
+        "Tag": "PRICE",
+        "Price":"BDT 110,000,000",
+        "Location": "Dhaka",
+        "Milage": "20,000 km"
+    },
+    {
+        "image": "Toyota.jpg",
+        "Title": "2022 AM GENERAL TOYOTA MODEL",
+        "Tag": "PRICE",
+        "Price":"BDT 11,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+    {
+        "image": "Toyota.jpg",
+        "Title": "2022 AM GENERAL TOYOTA MODEL",
+        "Tag": "PRICE",
+        "Price":"BDT 11,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+    {
+        "image": "Toyota.jpg",
+        "Title": "2022 AM GENERAL TOYOTA MODEL",
+        "Tag": "PRICE",
+        "Price":"BDT 11,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    },
+    {
+        "image": "Toyota.jpg",
+        "Title": "2022 AM GENERAL TOYOTA MODEL",
+        "Tag": "PRICE",
+        "Price":"BDT 11,000,000",
+        "Location": "Dhaka",
+        "Milage": "123,000 km"
+    }
+]

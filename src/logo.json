@@ -1,0 +1,35 @@
+[
+    {
+        "logo": "logo1.jpg",
+        "name": "TOYOTA"
+    },
+    {
+        "logo": "logo2.jpg",
+        "name": "HONDA"
+    },
+    {
+        "logo": "logo3.jpg",
+        "name": "NISSAN"
+    },
+    {
+        "logo": "logo4.jpg",
+        "name": "MITSUBISHI"
+    },
+    {
+        "logo": "logo5.jpg",
+        "name": "HYUNDAI"
+    },
+    {
+        "logo": "logo6.jpg",
+        "name": "LEXUS"
+    },
+    {
+        "logo": "logo7.jpg",
+        "name": "MARCEDES-BENZ"
+    },
+    {
+        "logo": "logo8.jpg",
+        "name": "BMW"
+    }
+
+]
